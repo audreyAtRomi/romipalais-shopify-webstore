@@ -16,7 +16,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p>New York, New York</p>",
+            "text": "<p>Happy Holidays</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
